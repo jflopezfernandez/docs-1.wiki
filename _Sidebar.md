@@ -5,6 +5,10 @@
 
 ### Development
 * [Github](https://github.com/codidact)
+** [Documentation Team](https://github.com/codidact/docs)
+** [Codidact Core Team](https://github.com/codidact/core)
+** [Landing Page Team](https://github.com/codidact/landing-page)
+** [Co-Design Framework Team](https://github.com/codidact/co-design)
 
 ### Social Media
 * [Discord Server](https://discord.gg/WZ7aTst)
